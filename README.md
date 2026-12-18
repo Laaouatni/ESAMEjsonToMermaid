@@ -28,6 +28,10 @@ basata su upload o API.
 - Schema dati tipizzato in TypeScript.
 - Tailwind CSS v4 integrato tramite plugin Vite.
 
+# screenshot
+<img width="1599" height="5428" alt="31218" src="https://github.com/user-attachments/assets/38754893-7e7e-4231-be47-571ddf0f4a04" />
+
+
 ## Tecnologie
 
 - Svelte 5
